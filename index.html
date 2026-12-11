@@ -4,7 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Farmhouse 3D model</title>
-<meta name="claude:search" content="Interactive 3D model of a farmhouse on a 4,600 var plot with a G+1 bungalow, double-height hall, pool, gazebo, open kitchen, kids play area, car parking, tractor shed and farm. Drag to orbit and zoom, switch between aerial, front, pool, farm and inside views, and toggle day or evening lighting. Looks like an architectural 3D site model or dollhouse cutaway.">
+<meta name="description" content="Interactive 3D model of a farmhouse on a 4,600 var plot: G+1 bungalow with a double-height hall, pool, gazebo, open kitchen, kids play area, parking, tractor shed and farm. Rotate, zoom, look inside, and switch on the evening lights.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Farmhouse · 3D model">
+<meta property="og:description" content="Explore the farmhouse in 3D: G+1 bungalow, pool, gazebo, lawn and farm on a 4,600 var plot. Rotate, zoom and look inside.">
+<meta property="og:url" content="https://milankunjadiya510.github.io/farmhouse/">
+<meta property="og:image" content="https://milankunjadiya510.github.io/farmhouse/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
 <style>
@@ -43,6 +52,7 @@ html,body{margin:0;height:100%;overflow:hidden;background:#cfe0ea;font:15px/1.45
 @media(max-width:600px){.card{padding:12px}.card h1{font-size:19px}.card p{display:none}.chip{font-size:12px;padding:0 10px}}
 </style>
 <div id="load"><div>Building the 3D farmhouse…<small id="loadmsg">Loading the 3D engine</small></div></div>
+<script>setTimeout(function(){var l=document.getElementById('load');if(l)l.innerHTML='<div>The 3D model is taking too long to load.<small>Check your connection and <a href="" style="color:inherit">reload the page</a>, or <a href="plans.html" style="color:inherit">see the 2D plans</a> instead.</small></div>';},15000);</script>
 <canvas id="view" aria-label="3D model of the farmhouse plot, bungalow, pool, gazebo and farm"></canvas>
 <div id="labels"></div>
 <section class="card" aria-label="Model controls">

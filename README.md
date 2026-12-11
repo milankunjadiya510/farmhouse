@@ -1,8 +1,10 @@
 # Farmhouse – Sevani–Bardoli Road
 
-- `index.html` – interactive 3D model (drag to rotate, view buttons, evening lights)
-- `plans.html` – corrected floor plans, elevation and site layout
-- `plans/` – the drawings as SVG files
+Live site: **https://milankunjadiya510.github.io/farmhouse/**
 
-To publish: Settings → Pages → Deploy from a branch → `main` / root.
-The site then opens at `https://<your-username>.github.io/<repo-name>/`.
+- [3D model](https://milankunjadiya510.github.io/farmhouse/) (`index.html`): drag to rotate, view buttons, look inside, evening lights
+- [Floor plans](https://milankunjadiya510.github.io/farmhouse/plans.html) (`plans.html`): corrected floor plans, elevation and site layout
+- `plans/`: the drawings as SVG files
+- `preview.png`: the picture shown when the link is shared
+
+The site is published with GitHub Pages from the `main` branch, so any change pushed to `main` goes live within a minute or two.
