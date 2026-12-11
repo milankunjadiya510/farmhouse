@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1145" height="903" viewBox="0 0 1145 903">
+<rect width="1145" height="903" fill="#ffffff"/>
+<defs><pattern id="crop" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#dfe9d2"/><line x1="0" y1="5" x2="10" y2="5" stroke="#9fbf86" stroke-width="2"/></pattern><pattern id="gravel" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#ece6d8"/><circle cx="2" cy="2" r="0.8" fill="#bfb49c"/></pattern></defs>
+<polygon points="-150.0,633.1178616104444 1245.1443888,803.1183119930371 1245.1443888,863.1183119930371 -150.0,693.1178616104444" fill="#d9d9d6"/>
+<text x="690.0" y="773.5" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#444" text-anchor="middle">SEVANI – BARDOLI ROAD</text>
+<rect x="15" y="20" width="55" height="702.362224" fill="#d9d9d6"/>
+<text x="43" y="361.181112" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="800" fill="#444" text-anchor="middle" transform="rotate(-90 43 361.181112)">VILLAGE ROAD (GAM TAL)</text>
+<polygon points="90.0,60.0 1085.1443888,60.0 1085.1443888,783.6220704 90.0,662.362224" fill="#f3f6ee" stroke="#2a2a28" stroke-width="3"/>
+<polygon points="90.0,60.0 674.4,60.0 674.4,733.5722464185678 90.0,662.362224" fill="url(#crop)"/>
+<line x1="674.4" y1="60.0" x2="674.4" y2="733.5722464185678" stroke="#1f4d2e" stroke-width="3" stroke-dasharray="8 5"/>
+<rect x="90.0" y="559.6" width="272.0" height="100.0" fill="url(#gravel)" stroke="#6f7a72" stroke-width="1" />
+<text x="226.0" y="607.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#1d2420" text-anchor="middle">Service yard</text><text x="226.0" y="620.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500" fill="#55625a" text-anchor="middle">tractor turning</text>
+<rect x="98.0" y="471.6" width="120.0" height="80.0" fill="#e3ddd0" stroke="#6f7a72" stroke-width="1" />
+<text x="158.0" y="509.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#1d2420" text-anchor="middle">Tractor shed</text><text x="158.0" y="522.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500" fill="#55625a" text-anchor="middle">30' × 20'</text>
+<rect x="226.0" y="471.6" width="60.0" height="80.0" fill="#e3ddd0" stroke="#6f7a72" stroke-width="1" />
+<text x="256.0" y="509.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#1d2420" text-anchor="middle">Store</text><text x="256.0" y="522.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500" fill="#55625a" text-anchor="middle">15' × 20'</text>
+<rect x="294.0" y="471.6" width="60.0" height="80.0" fill="#e3ddd0" stroke="#6f7a72" stroke-width="1" />
+<text x="324.0" y="509.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#1d2420" text-anchor="middle">Staff + WC</text><text x="324.0" y="522.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500" fill="#55625a" text-anchor="middle">15' × 20'</text>
+<rect x="370.0" y="83.6" width="32.0" height="476.0" fill="url(#gravel)" stroke="#b5ab95" stroke-width="1" />
+<text x="386.0" y="303.6220704" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#55625a" text-anchor="middle" transform="rotate(-90 386.0 303.6220704)">8 ft FARM TRACK</text>
+<rect x="522.0" y="507.6" width="152.0" height="196.0" fill="url(#gravel)" stroke="#6f7a72" stroke-width="1" />
+<text x="598.0" y="603.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#1d2420" text-anchor="middle">Car parking</text><text x="598.0" y="616.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500" fill="#55625a" text-anchor="middle">8 cars · 38' × 49'</text>
+<rect x="530.0" y="637.6" width="34.0" height="66.0" fill="none" stroke="#9a917c" stroke-width="0.8" />
+<rect x="530.0" y="507.6" width="34.0" height="66.0" fill="none" stroke="#9a917c" stroke-width="0.8" />
+<rect x="564.0" y="637.6" width="34.0" height="66.0" fill="none" stroke="#9a917c" stroke-width="0.8" />
+<rect x="564.0" y="507.6" width="34.0" height="66.0" fill="none" stroke="#9a917c" stroke-width="0.8" />
+<rect x="598.0" y="637.6" width="34.0" height="66.0" fill="none" stroke="#9a917c" stroke-width="0.8" />
+<rect x="598.0" y="507.6" width="34.0" height="66.0" fill="none" stroke="#9a917c" stroke-width="0.8" />
+<rect x="632.0" y="637.6" width="34.0" height="66.0" fill="none" stroke="#9a917c" stroke-width="0.8" />
+<rect x="632.0" y="507.6" width="34.0" height="66.0" fill="none" stroke="#9a917c" stroke-width="0.8" />
+<text x="230.0" y="311.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1f4d2e" text-anchor="middle">FARM BLOCK</text><text x="230.0" y="324.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500" fill="#55625a" text-anchor="middle">2,600 var · fruit trees, vegetables, drip</text>
+<circle cx="138.0" cy="143.62207039999998" r="6" fill="#4d7ea8"/><text x="148.0" y="147.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#55625a" text-anchor="start">Farm borewell + drip filter</text>
+<rect x="85.0" y="579.6220704" width="10" height="60.0" fill="#c58b2b"/>
+<text x="100.0" y="611.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="800" fill="#8a5a12" text-anchor="start">SERVICE GATE 15'</text>
+<polygon points="690.0,735.473129973889 746.0,742.2968145314519 746.0,343.6220704 890.0,343.6220704 890.0,287.6220704 690.0,287.6220704" fill="url(#gravel)" stroke="#b5ab95"/>
+<text x="718.0" y="523.6220704" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#55625a" text-anchor="middle" transform="rotate(-90 718.0 523.6220704)">14 ft DRIVEWAY</text>
+<text x="818.0" y="319.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#55625a" text-anchor="middle">Drop-off court</text>
+<rect x="690.0" y="730.473129973889" width="64.0" height="10" fill="#c58b2b"/>
+<text x="722.0" y="761.4" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="800" fill="#8a5a12" text-anchor="middle">MAIN GATE 16'</text>
+<line x1="674.0" y1="605.6220704" x2="690.0" y2="605.6220704" stroke="#b5ab95" stroke-width="64.0"/>
+<rect x="762.0" y="111.6" width="120.0" height="160.0" fill="#ffffff" stroke="#2a2a28" stroke-width="1" />
+<text x="822.0" y="189.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#1d2420" text-anchor="middle">G+1 BUNGALOW</text><text x="822.0" y="202.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500" fill="#55625a" text-anchor="middle">30' × 40' · 133 var</text>
+<rect x="830.0" y="271.6" width="36.0" height="24.0" fill="#e3ddd0" stroke="#6f7a72" stroke-width="1" />
+<text x="848.0" y="287.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#1d2420" text-anchor="middle"></text>
+<rect x="906.0" y="87.6" width="168.0" height="224.0" fill="#e6f0f2" stroke="#4d7ea8" stroke-width="1" />
+<text x="990.0" y="203.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#1d2420" text-anchor="middle"></text>
+<rect x="946.0" y="119.6" width="80.0" height="160.0" fill="#9fd0e6" stroke="#2f6f96" stroke-width="1" />
+<text x="986.0" y="197.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#1d2420" text-anchor="middle">POOL</text><text x="986.0" y="210.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500" fill="#55625a" text-anchor="middle">20' × 40'</text>
+<text x="1050.0" y="203.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9" font-weight="600" fill="#55625a" text-anchor="middle">deck</text>
+<text x="990.0" y="302.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#2f6f96" text-anchor="middle">4' safety fence + self-closing gate</text>
+<rect x="970.0" y="327.6" width="96.0" height="40.0" fill="#e3ddd0" stroke="#6f7a72" stroke-width="1" />
+<text x="1018.0" y="345.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#1d2420" text-anchor="middle">Pool plant + shower</text><text x="1018.0" y="358.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500" fill="#55625a" text-anchor="middle">24' × 10'</text>
+<rect x="834.0" y="67.6" width="48.0" height="32.0" fill="#cfe0ea" stroke="#6f7a72" stroke-width="1" />
+<text x="858.0" y="87.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#1d2420" text-anchor="middle">Sump</text>
+<circle cx="1058.0" cy="73.62207039999998" r="5" fill="#4d7ea8"/><text x="1034.0" y="77.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#2f6f96" text-anchor="end">Borewell</text>
+<rect x="690.0" y="175.6" width="48.0" height="48.0" fill="#e8e2d3" stroke="#6f7a72" stroke-width="1" />
+<text x="714.0" y="197.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#1d2420" text-anchor="middle">Septic</text><text x="714.0" y="210.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500" fill="#55625a" text-anchor="middle">+ soak pit</text>
+<rect x="762.0" y="367.6" width="168.0" height="192.0" fill="#dcebc9" stroke="#9fbf86" stroke-width="1" />
+<text x="846.0" y="467.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#1d2420" text-anchor="middle"></text>
+<circle cx="846.0" cy="463.6220704" r="28.0" fill="#bfe0ef" stroke="#2f6f96"/><text x="846.0" y="467.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#1d2420" text-anchor="middle">LAWN &amp; FOUNTAIN</text>
+<rect x="946.0" y="431.6" width="120.0" height="120.0" fill="#f1dfc8" stroke="#6f7a72" stroke-width="1" />
+<text x="1006.0" y="489.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#1d2420" text-anchor="middle">GAZEBO</text><text x="1006.0" y="502.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500" fill="#55625a" text-anchor="middle">30' × 30'</text>
+<rect x="994.0" y="583.6" width="80.0" height="160.0" fill="#f1dfc8" stroke="#6f7a72" stroke-width="1" />
+<text x="1034.0" y="661.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#1d2420" text-anchor="middle">Open kitchen</text><text x="1034.0" y="674.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500" fill="#55625a" text-anchor="middle">&amp; dining 20'×40'</text>
+<rect x="938.0" y="679.6" width="40.0" height="48.0" fill="#e3ddd0" stroke="#6f7a72" stroke-width="1" />
+<text x="958.0" y="707.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#1d2420" text-anchor="middle">WC</text>
+<text x="958.0" y="739.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="8" font-weight="700" fill="#55625a" text-anchor="middle">M / F</text>
+<rect x="810.0" y="583.6" width="112.0" height="120.0" fill="#fbe7b5" stroke="#6f7a72" stroke-width="1" />
+<text x="866.0" y="641.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#1d2420" text-anchor="middle">Kids play</text><text x="866.0" y="654.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500" fill="#55625a" text-anchor="middle">fenced · 28' × 30'</text>
+<rect x="762.0" y="695.6" width="32.0" height="40.0" fill="#e3ddd0" stroke="#6f7a72" stroke-width="1" />
+<text x="778.0" y="719.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#1d2420" text-anchor="middle"></text>
+<text x="778.0" y="718.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="8" font-weight="700" fill="#55625a" text-anchor="middle">Sec.</text>
+<rect x="762.0" y="655.6" width="32.0" height="32.0" fill="#e3ddd0" stroke="#6f7a72" stroke-width="1" />
+<text x="778.0" y="675.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#1d2420" text-anchor="middle"></text>
+<text x="778.0" y="674.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="8" font-weight="700" fill="#55625a" text-anchor="middle">Elec.</text>
+<circle cx="934.0" cy="571.6220704" r="4" fill="none" stroke="#2f6f96" stroke-width="2"/><text x="934.0" y="563.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="8" font-weight="700" fill="#2f6f96" text-anchor="middle">RWH pit</text>
+<text x="878.0" y="73.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#1d2420" text-anchor="middle"></text>
+<text x="762.0" y="88.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#1f4d2e" text-anchor="middle">GARDEN · 2,000 var</text>
+<line x1="90.0" y1="38" x2="1085.1443888" y2="38" stroke="#55625a"/><text x="587.6" y="32.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#55625a" text-anchor="middle">North side 75.83 m (248.8 ft)</text>
+<text x="1107.1443888" y="421.8110352" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#55625a" text-anchor="middle" transform="rotate(90 1107.1443888 421.8110352)">East 55.14 m (180.9 ft)</text>
+<text x="104.0" y="343.6220704" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#55625a" text-anchor="middle" transform="rotate(-90 104.0 343.6220704)">West 45.90 m (150.6 ft)</text>
+<text x="330.0" y="713.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#9a4b1c" text-anchor="middle">South frontage ≈ 76.4 m — confirm by survey</text>
+<circle cx="1105" cy="70" r="16" fill="#fff" stroke="#55625a"/><path d="M1105,57 L1110,74 L1105,70 L1100,74 z" fill="#1f4d2e"/><text x="1105.0" y="50.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="800" fill="#1f4d2e" text-anchor="middle">N</text>
+</svg>
